@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sincronizados</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Sincronizados</h1>
+      <p class="subtitle">
+        Versão genérica inspirada em The Mind, para jogar com amigos em uma tela só.
+      </p>
+    </header>
+
+    <section class="panel">
+      <div class="config">
+        <h2>Configurações</h2>
+        <label>
+          Número de jogadores:
+          <select id="numPlayers">
+            <option value="2">2 jogadores</option>
+            <option value="3">3 jogadores</option>
+            <option value="4">4 jogadores</option>
+          </select>
+        </label>
+
+        <label>
+          Vidas:
+          <input type="number" id="lives" min="1" max="5" value="3">
+        </label>
+
+        <label>
+          Estrelas (shurikens):
+          <input type="number" id="shurikens" min="0" max="5" value="1">
+        </label>
+
+        <label>
+          Nível máximo:
+          <input type="number" id="maxLevel" min="1" max="12" value="12">
+        </label>
+
+        <button id="startGameBtn" class="btn primary">Iniciar jogo</button>
+      </div>
+
+      <div class="status">
+        <h2>Status</h2>
+        <p><strong>Nível:</strong> <span id="levelDisplay">-</span></p>
+        <p><strong>Vidas:</strong> <span id="livesDisplay">-</span></p>
+        <p><strong>Estrelas:</strong> <span id="shurikensDisplay">-</span></p>
+        <p><strong>Cartas na mesa:</strong> <span id="tableDisplay">nenhuma</span></p>
+
+        <button id="useShurikenBtn" class="btn secondary" disabled>Usar estrela</button>
+        <button id="restartBtn" class="btn" disabled>Recomeçar</button>
+      </div>
+    </section>
+
+    <section class="players-section">
+      <h2>Jogadores</h2>
+      <p class="hint">
+        Cada pessoa só olha a <strong>sua</strong> linha de cartas.  
+        Quando decidir jogar, peça para clicarem na carta certa.
+      </p>
+      <div id="playersContainer" class="players-container">
+        <!-- Mãos dos jogadores serão renderizadas aqui -->
+      </div>
+    </section>
+
+    <section class="messages">
+      <h2>Mensagens</h2>
+      <div id="messagesBox" class="messages-box"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
