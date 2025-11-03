@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+.app {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.config,
+.status {
+  background: #111827;
+  border-radius: 8px;
+  padding: 12px 16px;
+  flex: 1 1 280px;
+}
+
+.config h2,
+.status h2,
+.players-section h2,
+.messages h2 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.config label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.config input,
+.config select {
+  margin-left: 4px;
+  padding: 2px 4px;
+  font-size: 0.9rem;
+}
+
+.btn {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  background: #374151;
+  color: #e5e7eb;
+}
+
+.btn.primary {
+  background: #2563eb;
+}
+
+.btn.secondary {
+  background: #16a34a;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.players-section {
+  background: #020617;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin-bottom: 8px;
+}
+
+.players-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.player {
+  background: #111827;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.player-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.player-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.card-button {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #4b5563;
+  background: #1f2937;
+  color: #f9fafb;
+  cursor: pointer;
+  min-width: 36px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.card-button:hover {
+  background: #374151;
+}
+
+.card-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.messages {
+  background: #020617;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.messages-box {
+  margin-top: 4px;
+  min-height: 60px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.message-line {
+  margin-bottom: 4px;
+}
+
+.message-info {
+  color: #e5e7eb;
+}
+
+.message-warning {
+  color: #f97316;
+}
+
+.message-error {
+  color: #f87171;
+}
+
+.message-success {
+  color: #4ade80;
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+  .panel {
+    flex-direction: column;
+  }
+}
